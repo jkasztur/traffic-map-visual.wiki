@@ -1,5 +1,7 @@
 Changes:
 
+* [10.5.2017] Resolved mapping of reports and weather to Java Objects
+* [9. 5.2017] Created first draft of the web page
 * [3. 5.2017] Added travis-ci integration testing
 * [2. 5.2017] Resolved downloading of weather reports
 * [1. 5.2017] Resolved downloading of traffic reports
