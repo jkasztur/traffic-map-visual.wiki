@@ -1,5 +1,6 @@
 ## Changes:
 
+* [11.5.2017] Update documentation
 * [10.5.2017] Resolved mapping of reports and weather to Java Objects
 * [9. 5.2017] Created first draft of the web page
 * [3. 5.2017] Added travis-ci integration testing
