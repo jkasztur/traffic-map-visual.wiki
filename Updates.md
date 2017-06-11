@@ -1,4 +1,5 @@
 ## Changes:
+* [11.6.2017] Resolved statistics data
 * [1 .6.2017] Added search engine
 * [30.5.2017] Reworked map to use Google Maps API
 * [18.5.2017] New addMarker fuction
@@ -11,3 +12,5 @@
 * [2. 5.2017] Resolved downloading of weather reports
 * [1. 5.2017] Resolved downloading of traffic reports
 * [27.4.2017] Basic project structure
+
+*list is incomplete, updated randomly  
