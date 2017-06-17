@@ -7,4 +7,5 @@
 * [Statistics](https://github.com/jkasztur/traffic-map-visual/wiki/Statistics)
 * [Weather](https://github.com/jkasztur/traffic-map-visual/wiki/Weather)
 * [Map](https://github.com/jkasztur/traffic-map-visual/wiki/Map-markers)
+* [Building and Deployment](https://github.com/jkasztur/traffic-map-visual/wiki/Building-and-Deployment)
 #### [Usage](https://github.com/jkasztur/traffic-map-visual/wiki/Usage)
