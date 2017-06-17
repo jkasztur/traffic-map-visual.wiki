@@ -7,7 +7,9 @@
    * for the main map
 * [Google Places Javascript API](https://developers.google.com/places/javascript/)
    * for the search engine
+
 ***
+
 ## Sites used:
 * [aplikace.policie.cz](http://aplikace.policie.cz/dopravni-informace/Default.aspx)
    * to download current traffic reports information
