@@ -1,6 +1,6 @@
 #### [Home](https://github.com/jkasztur/traffic-map-visual/wiki)
 #### [Development](https://github.com/jkasztur/traffic-map-visual/wiki/Development)
-* [Plan and Responsibilities](https://github.com/jkasztur/traffic-map-visual/wiki/The-Plan)
+* [Plan and Responsibilities](https://github.com/jkasztur/traffic-map-visual/wiki/Plan-and-Responsibilities)
 * [Updates](https://github.com/jkasztur/traffic-map-visual/wiki/Updates)
 * [Traffic Reports](https://github.com/jkasztur/traffic-map-visual/wiki/Traffic-Reports)
 * [Statistics](https://github.com/jkasztur/traffic-map-visual/wiki/Statistics)
