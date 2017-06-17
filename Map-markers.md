@@ -1,3 +1,5 @@
+## Development in progress
+
 Each marker on the map will symbolize one traffic accident downloaded from aplikace.policie.cz .
 The markers can be clicked to show basic information about the accident. 
 
