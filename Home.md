@@ -1,7 +1,12 @@
-# Responsibilities
+# Traffic Map Visual
 
-- Róbert Ďuriančík - download of traffic reports, create web page
-- Matej Sojak - transform the reports to Java objects
-- Jan Kasztura - download weather reports, documentation
+***
+## Assignment
+Visualization of traffic accidents, weather information and statistics on map background.
 
-To see specific tasks - see GitHub issues and commits
+***
+## Authors
+
+- Róbert Ďuriančík
+- Matej Sojak
+- Jan Kasztura
