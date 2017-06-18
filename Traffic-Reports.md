@@ -1,1 +1,1 @@
-Traffic reports are downloaded from [http://aplikace.policie.cz/dopravni-informace/Default.aspx](http://aplikace.policie.cz/dopravni-informace/Default.aspx) in XML format.
+Traffic reports are downloaded from [http://aplikace.policie.cz/dopravni-informace/Default.aspx](http://aplikace.policie.cz/dopravni-informace/Default.aspx) in XML format using the `TrafficReportsDataDownloader` class.
