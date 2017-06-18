@@ -6,7 +6,7 @@ The next step will be to create a web interface, so we can access out app. Once 
 ***
 ## Responsibilities
 
-- Róbert Ďuriančík - download of traffic reports, create web page
+- Róbert Ďuriančík - download of traffic reports, Front end
 - Matej Sojak - transform the reports to Java objects
 - Jan Kasztura - download weather reports, documentation
 
