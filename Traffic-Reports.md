@@ -1,1 +1,1 @@
-## Development in progress
+Traffic reports are downloaded from [http://aplikace.policie.cz/dopravni-informace/Default.aspx](http://aplikace.policie.cz/dopravni-informace/Default.aspx) in XML format.
