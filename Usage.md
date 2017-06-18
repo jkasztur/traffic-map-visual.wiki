@@ -13,7 +13,7 @@ Each marker represents one of the current running traffic incidents. After click
 ***
 
 ## Info Window
-The info window contains basic information about the traffic incident - from when, until when, where it happened and what is happening. In the top right corner there is a current temperature with an icon of the current cloudiness.After clicking "Show Details", the side panel is shown with detailed information about the incident.
+The info window contains basic information about the traffic incident - from when, until when, where it happened and what is happening. In the top right corner there is a current temperature with an icon of the current cloudiness.After clicking **"Show Details"**, the side panel is shown with detailed information about the incident.
 
 ***
 
@@ -25,7 +25,7 @@ The side panel contains detailed information about the traffic incident. It is d
 4. Current weather
 5. Statistics of traffic accidents in the region and district
 
-If a user wants to see a table with complete statistics of traffic accidents, he can click the "Show Complete Statistics" button in the Statistics section of the side panel.
+If a user wants to see a table with complete statistics of traffic accidents, he can click the **"Show Complete Statistics"** button in the Statistics section of the side panel.
 
 ***
 
