@@ -1,4 +1,4 @@
-## Development in progress
+After downloading, processing and loading all data, the web application will appear. At the top there is a panel with the name of the application and the search bar. The map fills the center of the application and at the bottom there is a bottom panel with copyright.
 
 ***
 
