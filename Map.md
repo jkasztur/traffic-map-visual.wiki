@@ -3,7 +3,7 @@ We use [Google Maps API](https://developers.google.com/maps/documentation/javasc
 ***
 
 ### Map Initialization
-After the data and map are loaded, the `addMarkers(reports)` method is called. This method processes JSON data on traffic reports gained from the `TrafficReportsBuilder.getJSONReports()` method. On each report item it calls the `addMarker(item)` method which adds a marker on the report location to the map and initializes the content of the info window using the `createInfoWindowContent(item)` method. The side-panel content is dynamically created using the `openSidePanel(item)` method after **"Show Details"** button in the info window is clicked.
+After the data and map are loaded, the `addMarkers(reports)` method is called. This method processes JSON data on traffic reports gained from the `TrafficReportsBuilder.getJSONReports()` method. On each report item it calls the `addMarker(item)` method which adds a marker on the report location to the map and initializes the content of the info window using the `createInfoWindowContent(item)` method. The side-panel content is dynamically created using the `openSidePanel(item)` method when the **"Show Details"** button in the info window is clicked.
 
 ***
 ### Search
