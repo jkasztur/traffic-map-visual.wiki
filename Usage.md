@@ -13,7 +13,7 @@ Each marker represents one of the current running traffic incidents. After click
 ***
 
 ## Info Window
-The info window contains basic information about the traffic incident - from when, till when, where it happened and what is happening. In the top right corner there is a current temperature with an icon of the current cloudiness.After clicking "Show Details", the side panel is shown with detailed information about the incident.
+The info window contains basic information about the traffic incident - from when, until when, where it happened and what is happening. In the top right corner there is a current temperature with an icon of the current cloudiness.After clicking "Show Details", the side panel is shown with detailed information about the incident.
 
 ***
 
