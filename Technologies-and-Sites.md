@@ -14,4 +14,4 @@
 * [aplikace.policie.cz](http://aplikace.policie.cz/dopravni-informace/Default.aspx)
    * to download current traffic reports information
 * [vdb.czso.cz](https://vdb.czso.cz/vdbvo2/faces/cs/index.jsf?page=vystup-objekt-vyhledavani&pvo=KRI08&bkvt=bmVob2Q.&vyhltext=nehod&z=T&f=TABULKA&katalog=all&evo=v240_!_VUZEMI97-100-101mv_1&&c=v38__RP2015&str=v111#w=)
-   * to download statistics information (latest from 2015)
+   * to download statistics information (latest from 2016)
