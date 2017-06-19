@@ -7,6 +7,11 @@
    * for the main map
 * [Google Places Javascript API](https://developers.google.com/places/javascript/)
    * for the search engine
+* [tomcat7-maven-plugin](http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/)
+   * for deploying to Apache Tomcat and Jboss Web Server
+* [karaf-maven-plugin](https://github.com/jboss-qa/karaf-maven-plugin)
+   * for deploying to Apache Karaf anf Jboss Fuse
+
 
 ***
 
