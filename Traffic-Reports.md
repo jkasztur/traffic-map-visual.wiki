@@ -3,4 +3,4 @@ Traffic reports are downloaded from [http://aplikace.policie.cz/dopravni-informa
 
 ## Mapping:
 Downloaded reports stored in a `NodeList` are mapped to a Java object using DOM with a current weather object already attached. Afterwards, they are mapped to a JSON object using the FasterXML/Jackson API.
-(For more information regarding the weather object please see: [this](https://github.com/jkasztur/traffic-map-visual/wiki/Weather)) 
+(For more information regarding the weather object please see [this](https://github.com/jkasztur/traffic-map-visual/wiki/Weather)) 
