@@ -8,6 +8,6 @@ The next step will be to create a web interface, so we can access out app. Once 
 
 - Róbert Ďuriančík - download of traffic reports, Front end
 - Matej Sojak - transform the reports to Java objects
-- Jan Kasztura - download weather reports, documentation
+- Jan Kasztura - weather reports, statistics, search, deployment
 
 To see specific tasks - see GitHub issues and commits
